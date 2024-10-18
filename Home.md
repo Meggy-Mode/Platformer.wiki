@@ -1,5 +1,5 @@
-# Hello People
-this is the wiki for platform game
+# Hello Players!!!
+This is the wiki for Platform
 
 Block types
 * Green Block / grass
