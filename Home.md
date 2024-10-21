@@ -10,7 +10,7 @@ the green block the generic platform for pretty much every platform game
 * Yellow Block / sticky
 
 the yellow block allows the player to "stick" by pressing and holding either the "a" key or the "d" key 
-you also slowly fall
+\nyou also slowly fall
 
 
 * Lime Block / bouncy
