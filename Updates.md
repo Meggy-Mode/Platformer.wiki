@@ -1,6 +1,6 @@
 # All updates
 
-## 1.00
+## 1.00.0
 ### idk
 Added grass block, sticky block, bouncy block, and stone block
 
