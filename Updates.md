@@ -16,7 +16,7 @@ Added sharp block
 
 Added level 3
 
-##1.00.03
+## 1.00.03
 ### 12/9/2024
 
 Added level editor!
