@@ -1,13 +1,13 @@
 # All updates
 
-## 1.00.01
+## 1.00
 ### idk
 Added grass block, sticky block, bouncy block, and stone block
 
 Added levels 1-2
 
 
-## 1.00.02 
+## 1.00.1
 ### 10/21/2024
 
 Fixed block collision. Changed Yellow blocks to where you slowly fall while holding A or D
@@ -16,7 +16,7 @@ Added sharp block
 
 Added level 3
 
-## 1.00.03
+## 1.01.0
 ### 12/9/2024
 
 Added level editor!
