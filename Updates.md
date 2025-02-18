@@ -24,3 +24,10 @@ Added level editor!
 And uploading your own Json level files
 
 Added level 4
+
+## 1.02.0
+### 17/2/2025
+
+Added player shadows!
+-Shadows are still kinda bugged.
+
