@@ -2,7 +2,7 @@
 
 Once you have made a custom map you can open the Json file that was downloaded and under the texture value add a URL for the image you want to use
 
-`{
+```{
   "blocks": [
     {
       "id": 11,
@@ -19,4 +19,4 @@ Once you have made a custom map you can open the Json file that was downloaded a
       "level": 1
     }
   ]
-}`
+}```
