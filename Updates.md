@@ -32,3 +32,11 @@ Added player shadows!
 
 -Shadows are still kinda bugged.
 
+## 1.02.0
+### 22/10/2025
+
+Updated player shadows
+
+-Shadows now track the player much better and are less glitchy
+
+
